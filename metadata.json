@@ -1,0 +1,6 @@
+{
+  "name": "Ride-Sharing Analytics Lakehouse",
+  "description": "End-to-end ride-sharing data lakehouse across NYC TLC and Porto GPS telemetry with Bronze-Silver-Gold medallion pipelines, quarantine alerting, read-only AI SQL agent, and LightGBM demand forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
