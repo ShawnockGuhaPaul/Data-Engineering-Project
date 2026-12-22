@@ -1,0 +1,92 @@
+/*
+ * Makes react-querybuilder match the rest of the Custom Report tab (rounded controls, blue accents).
+ * Tailwind's reset removes the borders and backgrounds of selects, inputs and buttons; this puts them back,
+ * only inside the query builder.
+ */
+.queryBuilder {
+  font-size: 12px;
+  color: #0f172a;
+}
+
+.queryBuilder .ruleGroup {
+  background: rgba(239, 246, 255, 0.7); /* blue-50 */
+  border: 1px solid #bfdbfe; /* blue-200 */
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.queryBuilder .ruleGroup .ruleGroup {
+  background: rgba(219, 234, 254, 0.6); /* blue-100 */
+}
+
+.queryBuilder .ruleGroup-header,
+.queryBuilder .rule {
+  gap: 6px;
+  align-items: center;
+}
+
+.queryBuilder .rule {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 6px 8px;
+}
+
+.queryBuilder select,
+.queryBuilder input:not([type='checkbox']):not([type='radio']) {
+  border: 1px solid #cbd5e1; /* slate-300 */
+  border-radius: 6px;
+  background: #fff;
+  color: #0f172a;
+  padding: 4px 8px;
+  min-height: 28px;
+  font-size: 12px;
+}
+
+.queryBuilder select:focus,
+.queryBuilder input:focus {
+  outline: none;
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 1px #1d4ed8;
+}
+
+.queryBuilder input[type='checkbox'],
+.queryBuilder input[type='radio'] {
+  appearance: auto;
+  width: 14px;
+  height: 14px;
+}
+
+.queryBuilder button {
+  border: 1px solid #93c5fd; /* blue-300 */
+  border-radius: 999px;
+  background: #fff;
+  color: #1e40af; /* blue-800 */
+  padding: 3px 12px;
+  min-height: 28px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.queryBuilder button:hover {
+  background: #eff6ff;
+}
+
+.queryBuilder .rule-remove,
+.queryBuilder .ruleGroup-remove {
+  border-color: #cbd5e1;
+  color: #64748b;
+  padding: 3px 9px;
+}
+
+.queryBuilder .rule-remove:hover,
+.queryBuilder .ruleGroup-remove:hover {
+  background: #fef2f2;
+  border-color: #fca5a5;
+  color: #b91c1c;
+}
+
+.queryBuilder label {
+  font-size: 12px;
+}
