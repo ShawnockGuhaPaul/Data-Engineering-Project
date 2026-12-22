@@ -1,0 +1,25 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Windows download markers (created when copying files into WSL)
+*Zone.Identifier
+
+# Generated / large data (re-create with the pipelines)
+data/bronze_delta/
+data/silver_delta/
+data/gold_delta/
+data/_warehouse/
+data/_spark_tmp/
+data/raw/*
+!data/raw/.gitkeep
